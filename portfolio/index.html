@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио Фроловой Евы — web-разработчик (backend & frontend).">
+  <meta name="theme-color" content="#e9e3df">
+  <title>Фролова Ева — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="На главную">ЕФ<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#about">О себе</a>
+      <a href="#skills">Навыки</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Переключить тему">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+      <span class="theme-label">Тёмная тема</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>PERSONAL WEBSITE / 2026</span><span>ИСиП · WEB DEVELOPMENT</span></div>
+      <p class="hero-kicker">hello, world —</p>
+      <h1 id="hero-title">PORTFOLIO<span class="hero-period">.</span></h1>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="assets/portrait.webp" alt="Фотография">
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-identity">
+          <p class="eyebrow">WEB DEVELOPER · BACKEND & FRONTEND</p>
+          <h2>Фролова Ева</h2>
+          <p>Группа: ИСиП-23-9-1</p>
+        </div>
+        <p class="hero-slogan">Создаю цифровые решения,<br>в которых есть логика и стиль.</p>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Прокрутить к разделу О себе">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="content-section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / INTRODUCTION</p>
+        <h2>О СЕБЕ<span>.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-lead">
+          <span class="big-quote">“</span>
+          <p class="lead-text">Мне интересно превращать идеи в понятные, удобные и красивые цифровые продукты.</p>
+        </div>
+        <div class="about-copy">
+          <p>Меня зовут Ева, я учусь на направлении «Информационные системы и программирование». Сейчас развиваюсь в веб-разработке и знакомлюсь с тем, как устроены сайты — от интерфейса до серверной логики.</p>
+          <p>В процессе обучения изучаю HTML, CSS и JavaScript, выполняю практические задания и пробую самостоятельно собирать веб-страницы. Больше всего меня привлекает сочетание визуальной части и логики приложения.</p>
+          <p>В будущем вижу себя web-разработчиком, который может работать и с frontend, и с backend, создавать цельные проекты и постоянно улучшать свои навыки.</p>
+          <div class="about-note"><span>МОЯ ЦЕЛЬ</span><strong>Учиться, пробовать новое и создавать проекты, которыми можно гордиться.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section skills-section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">02 / TOOLKIT</p>
+        <h2>НАВЫКИ<span>.</span></h2>
+        <p class="section-intro">Мой текущий учебный набор инструментов.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Фильтр навыков">
+        <button class="filter-btn is-active" data-filter="all" type="button">Все</button>
+        <button class="filter-btn" data-filter="frontend" type="button">Frontend</button>
+        <button class="filter-btn" data-filter="backend" type="button">Backend</button>
+        <button class="filter-btn" data-filter="tools" type="button">Инструменты</button>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card" data-category="frontend"><span class="skill-number">01</span><h3>HTML5</h3><p>Структура и семантическая разметка</p><span class="skill-level">Знаю основы · использую в проектах</span></article>
+        <article class="skill-card" data-category="frontend"><span class="skill-number">02</span><h3>CSS3</h3><p>Стили и адаптивность</p><span class="skill-level">Знаю основы · практикуюсь</span></article>
+        <article class="skill-card" data-category="frontend"><span class="skill-number">03</span><h3>JavaScript</h3><p>Основы языка и интерактивность</p><span class="skill-level">Изучаю · выполняю учебные задачи</span></article>
+        <article class="skill-card" data-category="backend"><span class="skill-number">04</span><h3>Backend</h3><p>Серверная логика и обработка данных</p><span class="skill-level">Знакомлюсь с основами</span></article>
+        <article class="skill-card" data-category="backend"><span class="skill-number">05</span><h3>SQL / БД</h3><p>Запросы и базовые принципы хранения данных</p><span class="skill-level">Теория и практика· уверенно пользуюсь</span></article>
+        <article class="skill-card" data-category="tools"><span class="skill-number">06</span><h3>Git / GitHub</h3><p>Контроль версий и работа с репозиториями</p><span class="skill-level">Знаю базовые команды</span></article>
+        <article class="skill-card" data-category="tools"><span class="skill-number">07</span><h3>VS Code</h3><p>Среда разработки и расширения</p><span class="skill-level">Использую в учебных проектах</span></article>
+        <article class="skill-card" data-category="tools"><span class="skill-number">08</span><h3>Figma</h3><p>Просмотр макетов и основы композиции</p><span class="skill-level">Начальный уровень</span></article>
+      </div>
+      <div class="interest-strip"><span>СЕЙЧАС МНЕ ОСОБЕННО ИНТЕРЕСНО</span><p>Адаптивный дизайн · JavaScript-интерактивность · устройство серверной части</p></div>
+    </section>
+
+    <section class="content-section portfolio-section" id="portfolio">
+      <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>ПОРТФОЛИО<span>.</span></h2>
+        <p class="section-intro"></p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top"><span>PROJECT 01</span><span>WEB / 2026</span></div>
+          <div class="slider" data-slider>
+            <div class="slides">
+              <div class="slide">
+                <img src="assets/project-1-1.jpg" alt="Проект 1 — фото 1">
+              </div>
+              <div class="slide">
+                <img src="assets/project-1-2.jpg" alt="Проект 1 — фото 2">
+              </div>
+              <div class="slide">
+                <img src="assets/project-1-3.jpg" alt="Проект 1 — фото 3">
+              </div>
+            </div>
+            <button class="slider-arrow prev" type="button" aria-label="Предыдущий слайд">←</button>
+            <button class="slider-arrow next" type="button" aria-label="Следующий слайд">→</button>
+            <div class="slider-dots" aria-label="Выбрать слайд"><button class="dot is-active" aria-label="Слайд 1" type="button"></button><button class="dot" aria-label="Слайд 2" type="button"></button><button class="dot" aria-label="Слайд 3" type="button"></button></div>
+          </div>
+          <div class="project-description"><h3>Сайт для студии фитнеса "AURA"</h3><p>Сайт для студии фитнеса, с онлайн-записью на занятия, со спец. возможностями администратора, отзывами и оценками трениров и личным кабинетом, курсовой проект.</p><span class="project-tags">HTML · CSS · JAVASCRIPT · PHP</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-top"><span>PROJECT 02</span><span>WEB / 2026</span></div>
+          <div class="slider" data-slider>
+              <div class="slides">
+<div class="slide">
+        <img src="assets/project-2-1.jpg" alt="Проект 2 — фото 1">
+    </div>
+
+    <div class="slide">
+        <img src="assets/project-2-2.jpg" alt="Проект 2 — фото 2">
+    </div>
+
+    <div class="slide">
+        <img src="assets/project-2-3.jpg" alt="Проект 2 — фото 3">
+    </div>
+
+</div>
+            <button class="slider-arrow prev" type="button" aria-label="Предыдущий слайд">←</button>
+            <button class="slider-arrow next" type="button" aria-label="Следующий слайд">→</button>
+            <div class="slider-dots" aria-label="Выбрать слайд"><button class="dot is-active" aria-label="Слайд 1" type="button"></button><button class="dot" aria-label="Слайд 2" type="button"></button><button class="dot" aria-label="Слайд 3" type="button"></button></div>
+          </div>
+          <div class="project-description"><h3>Сайт для студии танцев "ELITE"</h3><p>В этом проекте был создан сайт и логотип для танцевальной студии, основная функция - это онлайн-запись, курсовой проект.</p><span class="project-tags">HTML · CSS · PHP</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="learning-band">
+      <p class="eyebrow">NEXT STEP / PRACTICE</p>
+      <h2>ЧЕМУ ХОЧУ<br>НАУЧИТЬСЯ <span>↓</span></h2>
+      <p>Хочу получить практический опыт командной разработки, научиться увереннее работать с Git, API и базами данных, а также глубже разобраться в создании адаптивных интерфейсов и серверной логики.</p>
+    </section>
+
+    <section class="content-section contacts-section" id="contacts">
+      <div class="section-heading">
+        <p class="eyebrow">04 / SAY HELLO</p>
+        <h2>ДАВАЙТЕ<br>БУДЕМ НА СВЯЗИ<span>.</span></h2>
+      </div>
+      <div class="contacts-grid">
+        <div class="social-links">
+          <a href="https://github.com/Evvussya1508" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><b>↗</b><small>Профиль и учебные проекты</small></a>
+          <a href="Я пользуюсь мессенджером MAX. Присоединяйся! https://max.ru/u/f9LHodD0cOKefVBVB4TL6Qafi6kC6EZwfq1nQs9bQNqaKbHsKIywAZERhts" target="_blank" rel="noopener noreferrer"><span>MAX</span><b>↗</b><small>Написать мне</small></a>
+          <div class="contact-mail"><span>EMAIL</span><p>evvussya1508@mail.ru</p></div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Оставить сообщение</h3>
+          <label for="name">Ваше имя</label>
+          <input id="name" name="name" type="text" placeholder="Как к вам обращаться?" required minlength="2">
+          <label for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" placeholder="Напишите пару слов..." required minlength="10"></textarea>
+          <button class="submit-btn" type="submit">ОТПРАВИТЬ <span>↗</span></button>
+          <p class="form-message" aria-live="polite"></p>
+        
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">ЕФ<span>.</span></a>
+    <p>ФРОЛОВА ЕВА · ИСиП-23-9-1</p>
+    <a href="#home">НАВЕРХ ↑</a>
+    <small>© 2026 · PERSONAL PORTFOLIO</small>
+  </footer>
+</body>
+</html>
