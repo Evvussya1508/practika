@@ -1,0 +1,165 @@
+/* ===== Базовые переменные ===== */
+:root {
+  --bg: #111418;
+  --card: #1b1f24;
+  --accent: #2ee6a8;
+  --text: #eef2f5;
+  --muted: #9aa6b2;
+  --danger: #ff5252;
+  --radius: 12px;
+}
+
+/* ===== Сброс ===== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; border-radius: 10px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: 1100px; margin: auto; padding: 0 16px; }
+
+/* ===== Шапка ===== */
+header { border-bottom: 1px solid #2a2f36; }
+.nav {
+  display: flex; flex-wrap: wrap; gap: 14px;
+  align-items: center; padding: 12px 0; font-size: 14px;
+}
+.nav .brand { font-weight: 800; letter-spacing: .5px; color: var(--text); }
+.nav a { color: var(--text); }
+.tel { margin-left: auto; font-weight: 700; }
+
+/* ===== Hero ===== */
+.hero { padding: 48px 0; }
+.hero h1 {
+  font-size: clamp(24px, 5vw, 44px);
+  color: var(--accent);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+.hero > .wrap > p { color: var(--muted); margin-bottom: 20px; }
+.hero img { margin: 20px 0; }
+
+/* ===== 4 колонки «Продажа / Монтаж / Сервис / Ремонт» ===== */
+.pillars {
+  display: grid; gap: 12px;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 24px 0;
+}
+.pill {
+  background: var(--card);
+  border: 1px solid #2a2f36;
+  border-radius: var(--radius);
+  padding: 14px;
+}
+.pill b { color: var(--accent); display: block; margin-bottom: 6px; font-size: 14px; letter-spacing: .5px; }
+.pill p { font-size: 13px; color: var(--muted); }
+
+/* ===== Статистика ===== */
+.stats {
+  display: grid; gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 18px 0 0;
+}
+.stat {
+  background: #fff; color: #111;
+  border-radius: var(--radius);
+  padding: 16px; text-align: center;
+}
+.stat b { font-size: 26px; display: block; }
+
+/* ===== Заголовки секций ===== */
+h2 {
+  margin: 36px 0 14px;
+  font-size: clamp(20px, 3vw, 28px);
+}
+h3 { margin: 8px 0; font-size: 17px; }
+
+/* ===== Сетка карточек ===== */
+.grid {
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.card {
+  background: var(--card);
+  border: 1px solid #2a2f36;
+  border-radius: 14px;
+  padding: 16px;
+}
+.price {
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 20px;
+  margin-top: 8px;
+}
+ul { padding-left: 18px; color: var(--muted); font-size: 14px; margin-top: 6px; }
+li { margin-bottom: 4px; }
+
+/* ===== Форма ===== */
+form {
+  display: grid; gap: 8px;
+  max-width: 520px;
+  margin-top: 12px;
+}
+input, select, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #3a414a;
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  font-family: inherit;
+}
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--accent);
+  border-color: var(--accent);
+}
+textarea { min-height: 80px; resize: vertical; }
+button {
+  background: var(--accent);
+  color: #06231a;
+  border: 0;
+  font-weight: 800;
+  padding: 13px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: filter .15s;
+}
+button:hover { filter: brightness(1.08); }
+button:active { transform: translateY(1px); }
+.err {
+  color: var(--danger);
+  font-size: 13px;
+  min-height: 18px;
+  margin-top: 4px;
+}
+
+/* ===== Подвал ===== */
+footer {
+  border-top: 1px solid #2a2f36;
+  margin-top: 40px;
+  padding: 20px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+footer h3 { color: var(--text); }
+
+/* ===== Адаптив ===== */
+@media (max-width: 760px) {
+  .pillars { grid-template-columns: repeat(2, 1fr); }
+  .stats   { grid-template-columns: 1fr; }
+  .tel     { width: 100%; margin: 8px 0 0; }
+}
+@media (max-width: 420px) {
+  .pillars { grid-template-columns: 1fr; }
+  .hero    { padding: 28px 0; }
+  .nav     { gap: 8px; font-size: 13px; }
+}
